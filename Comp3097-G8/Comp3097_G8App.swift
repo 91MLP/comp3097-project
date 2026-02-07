@@ -11,7 +11,7 @@ import SwiftUI
 struct Comp3097_G8App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
         }
     }
 }
